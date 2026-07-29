@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 선택자
+        1) 태그 선택자
+        2) 아이디 선택자 
+        3) 클래스 선택자
+        4) 전체 선택자 : *
+        5) 자손 선택자 : 공백
+        5) 자식 선택자 : >
+        
+        */
+
+      div * {
+        /* background-color: antiquewhite; */
+        color: orange;
+      }
+      .color {
+        color: blue;
+      }
+      .line {
+        text-decoration: underline;
+      }
+      .weight {
+        font-weight: bold;
+      }
+      .color {
+        color: olive;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 전역 속성 : id:#(중복X), class:.(중복 가능), ... -->
+    <div>
+      <h1 id="title">css 선택자</h1>
+      <h1>css 선택자2</h1>
+    </div>
+    <ul>
+      <li class="color">list1</li>
+      <li class="color line">list2</li>
+      <li class="color line weight">list3</li>
+    </ul>
+  </body>
+</html>

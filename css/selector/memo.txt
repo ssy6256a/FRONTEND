@@ -1,0 +1,4 @@
+selector ==> css, javascript, 크롤링 할 때 사용
+
+ctrl + alt + 방향키 : 특정 부분 드래그
+드래그 / ctrl + shift + p / wrap : 추가 수정

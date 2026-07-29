@@ -1,0 +1,47 @@
+/*  
+
+
+
+myquote 영역을 선택 후 테두리 클래스명을 이용한 형태와 인접형제선택자를 이용한 방식 
+ */
+p {
+  color: blue;
+}
+
+#Lastname {
+  color: red;
+}
+div.intro {
+  background-color: cadetblue;
+}
+h1,
+h3,
+th {
+  color: green;
+}
+th,
+td {
+  padding: 10px;
+}
+h1:hover {
+  background-color: chartreuse;
+}
+[title~="beautiful"] {
+  text-decoration: underline;
+}
+p.myquoto {
+  border: 2px solid black;
+}
+ul#Listfriends + .myquote {
+  border: 2px dotted black;
+}
+/* odd(==2n + 1), even(==2n) */
+table tr:nth-child(even) {
+  background-color: blanchedalmond;
+}
+table tr:first-child {
+  background-color: black;
+}
+table tr > th {
+  color: white;
+}
