@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./data/favicon.ico" />
     <title>Document</title>
   </head>
   <body>
@@ -34,10 +35,32 @@
               url
               week
 
-
+          input 요소에 사용할 수 있는 속성들
+          value, readonly, disabled, size, maxlength, min, max, multiple
+          pattern(+정규식), placeholder(예시 보여줄 때), required(무조건 입력값 요구),autofocus(처음 창 띄울 때 먼저 작성 요구)
+          
+          form 요소에 사용할 수 있는 속성들
+          action, method, autocomplite(on/off), novalidate(required => 작동x)
     -->
 
-    <form action="table.html" method="get">
+    <form
+      action="table.html"
+      method="get"
+      autocomplete="off"
+      novalidate
+      id="form1"
+    >
+      <div>
+        <label for="tel">전화번호</label>
+        <input
+          type="tel"
+          name="tel"
+          id="tel"
+          pattern="[0-9]{3}-[0-9]{4}-[0-9]{4}"
+          placeholder="010-0000-0000"
+          autofocus
+        />
+      </div>
       <div>
         <!-- <label for="name">이름</label>
         <input type="text" name="name" id="name" /> -->
@@ -47,10 +70,9 @@
             type="text"
             name="name"
             id="name"
-            readonly
-            value="john"
-            disabled
             size="50"
+            pattern="[가-힣]{2,}"
+            required
           />
         </label>
         <label>
@@ -91,7 +113,7 @@
       <p>month</p>
       <div><input type="month" name="" id="" /></div>
       <p>number</p>
-      <div><input type="number" name="" id="" min="1" max="3" /></div>
+      <div><input type="number" name="" id="" min="1" step="3" /></div>
       <p>password</p>
       <div><input type="password" name="" id="" /></div>
       <p>search</p>
@@ -107,12 +129,15 @@
       <br />
       <div>
         <select name="cars" id="cars" size="5" multiple>
-          <option value="">------</option>
-          <option value="volvo">volvo</option>
-          <option value="audi">audi</option>
-          <option value="benz">benz</option>
-          <option value="kia">kia</option>
-          <option value="hundai">hundai</option>
+          <optgroup label="foreign brand car">
+            <option value="volvo">volvo</option>
+            <option value="audi">audi</option>
+            <option value="benz">benz</option>
+          </optgroup>
+          <optgroup label="domestic">
+            <option value="kia">kia</option>
+            <option value="hundai">hundai</option>
+          </optgroup>
         </select>
       </div>
       <div>
@@ -122,7 +147,16 @@
         <input type="submit" value="전송" />
         <input type="reset" value="초기화" />
         <input type="button" value="보내기" />
+
+        <button type="submit">submint</button>
+        <button type="reset">reset</button>
+        <button type="button">button</button>
       </div>
     </form>
+    <fieldset form="form1">
+      <legend>Personalia:</legend>
+      <label for="fname">First name:</label>
+      <input type="text" name="fname" id="fname" form="form1" />
+    </fieldset>
   </body>
 </html>

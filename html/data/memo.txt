@@ -1,0 +1,11 @@
+목표 : web 어플리케이션 개발
+
+web 어플리케이션 구성
+- 프론트 엔드 : (html:구조, css:디자인, javascript:동작기능, typescript)--> 기본 // @react, vue
+- 백 엔드 : 데이터베이스 -- @ 파이썬 기반의 백엔드 (django, fatapi, falsk)
+				  -- 자바 기반의 백엔드 (springboot, spring)
+				  -- 자바 스크립트 기반의 백엔드 (Node.js)
+
+HTML : 페이지 구조
+--> Hyper Text *Markup Language 의 약자 
+*mark up : 문서에 구조나 의미를 표시하기 위해 태그를 추가하는 것
