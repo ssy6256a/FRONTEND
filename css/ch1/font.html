@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* @import : 다른 css 포함할 때 사용 */
+      @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+      @import url("https://fonts.googleapis.com/css2?family=Nanum+Brush+Script&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+      html {
+        font-size: 16px;
+        font-family:
+          "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+      }
+      p {
+        font-style: oblique;
+        font-weight: bolder;
+        /* font-size: 20px; */
+      }
+      div {
+        font-size: 2em;
+      }
+      p.line {
+        text-decoration: overline line-through underline;
+      }
+      .transform {
+        text-transform: capitalize;
+      }
+
+      .shadow {
+        /* x좌표, y좌표(흐림) 색상 */
+        text-shadow:
+        /* 오른쪽  */
+          1px 0 white,
+          /* 왼쪽 */ -1px 0 white,
+          /* 위 */ 0 1px white,
+          /* 아래 */ 0 -1px white,
+          1px 1px white,
+          1px -1px white,
+          -1px 1px white,
+          -1px -1px white,
+          /* 바깥쪽 자주색 */ 2px 0px plum,
+          -2px 0px plum,
+          0px -2px plum,
+          0px -2px plum,
+          2px 1px plum,
+          -2px 1px plum,
+          2px -1px plum,
+          -2px -1px plum,
+          1px 2px plum,
+          -1px 2px plum,
+          1px -2px plum,
+          -1px -2px plum,
+          2px 2px plum,
+          -2px 2px plum,
+          2px -2px plum,
+          -2px -2px plum;
+      }
+      .shadow2 {
+        text-shadow: 2px 2px lightgray;
+      }
+      .align {
+        /* text-align: center; */
+        text-indent: 1em;
+        letter-spacing: -2px;
+        /* word-spacing: 0.5em; */
+        line-height: 1.5em;
+      }
+
+      .open-sans-text {
+        font-family: "Open Sans", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 600px;
+        font-style: normal;
+        font-variation-settings: "wdth" 100;
+      }
+
+      .open-sans-uniquifier {
+        font-family: "Open Sans", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 600px;
+        font-style: normal;
+        font-variation-settings: "wdth" 100;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 글자(font-), 텍스트 스타일
+    font-style : 기울임(oblique,italic)
+    font-weight : 굵기
+    font-size : 글자 크기(px,em,rem,%)
+        em,rem,% : 부모요소의 크기에 비례해서 표현
+
+    font-family : 사용할 글꼴 지정
+    웹 폰트 
+
+    텍스트 스타일(text-*)
+    text-decoration : 꾸미기
+    text-shadow :그림자
+    text-aligh : 정렬
+    text-indent : 들여쓰기(양수), 내어쓰기(음수)
+
+    단어 간격
+    단어간격 : word-spacing
+    자간 : letter-spacing
+
+    줄 높이
+    line-height : 주로 1.5em을 사용
+
+    -->
+    <p>서체 스타일과 굵기</p>
+    바깥
+    <div>
+      중간
+      <div>안쪽</div>
+    </div>
+    <p class="line open-sans-uniquifier">텍스트 데코레이션</p>
+    <div class="transform">HTML & CSS Programing is fun!</div>
+    <div class="shadow">text-shadow를 사용하면 텍스트에 그림자 적용</div>
+    <div class="shadow2">text-shadow를 사용하면 텍스트에 그림자 적용2</div>
+    <p class="open-sans-text">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Porro, delectus
+      explicabo atque laudantium possimus, dolorem, eligendi distinctio
+      voluptatem culpa cum dolor a suscipit. Facilis sunt ea blanditiis nihil?
+      Doloribus tenetur adipisci, cum asperiores in, voluptatem quae quos nihil
+      suscipit vero reprehenderit dolor dolore modi, impedit inventore
+      temporibus natus repudiandae dolorem.
+    </p>
+  </body>
+</html>
