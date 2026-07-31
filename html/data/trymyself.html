@@ -3,58 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>로그인</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0;
+      }
+      h2 {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 40px;
+      }
+      form {
+        display: flex;
+        justify-content: center;
+      }
+      button {
+        display: flex;
+        justify-content: center;
+      }
+    </style>
   </head>
   <body>
-    <h1>안녕하세요</h1>
-    <p>HTML을 공부하고 있습니다.</p>
-    <ul>
-      <li>사과</li>
-      <li>바나나</li>
-      <li>포도</li>
-    </ul>
-    <a href="http://naver.com">네이버</a>
-    <img src="cat.jpg" alt="고양이" />
-    <table border="1">
-      <tr>
-        <th>이름</th>
-        <th>나이</th>
-      </tr>
-      <tr>
-        <td>홍길동</td>
-        <td>20</td>
-      </tr>
-      <tr>
-        <td>김철수</td>
-        <td>22</td>
-      </tr>
-    </table>
+    <h2>로그인</h2>
     <form>
-      <h1>로그인</h1>
-      <label for="name">아이디:</label>
-      <input type="text" name="아이디" id="아이디" /><br />
+      <label for="id">아이디:</label>
+      <input type="text" name="id" id="id" />
       <label for="password">비밀번호:</label>
-      <input type="password" name="비밀번호" id="password" /><br />
-      <input type="submit" value="로그인" />
-      <button type="reset">초기화</button>
+      <input type="password" name="password" id="password" />
     </form>
-    <div>
-      <h1>학생 정보</h1>
-      <p>이름 : 홍길동</p>
-      <p>나이 : 20</p>
-    </div>
-    <p>안녕하세요. <span>HTML</span>입니다.</p>
-    <p class="hi">안녕하세요.</p>
-    <p class="hi">반갑습니다.</p>
-    <h1 id="title">학생 정보</h1>
-    <a href="https://naver.com" title="클릭하세요">네이버</a>
-
-    <div class="notice">
-      <h2>공지사항</h2>
-      <p>
-        <span>중요</span><br />
-        시험은 금요일입니다.
-      </p>
+    <button type="submit">로그인 버튼</button>
+    <div class="container">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+      <div>4</div>
     </div>
   </body>
 </html>
