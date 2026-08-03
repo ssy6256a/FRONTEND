@@ -3,41 +3,67 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>로그인</title>
+    <title>Document</title>
     <style>
-      * {
-        margin: 0px;
-        padding: 0;
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
       }
-      h2 {
+      .menu {
         display: flex;
         justify-content: center;
-        margin-bottom: 40px;
+        list-style: none;
+        gap: 30px;
       }
-      form {
-        display: flex;
-        justify-content: center;
+      .project {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
       }
-      button {
-        display: flex;
-        justify-content: center;
+      .project .card {
+        padding: 20px;
+        border: 1px solid black;
+      }
+      h1,
+      footer {
+        text-align: center;
+      }
+      .card {
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        transition: 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-5px);
       }
     </style>
   </head>
   <body>
-    <h2>로그인</h2>
-    <form>
-      <label for="id">아이디:</label>
-      <input type="text" name="id" id="id" />
-      <label for="password">비밀번호:</label>
-      <input type="password" name="password" id="password" />
-    </form>
-    <button type="submit">로그인 버튼</button>
     <div class="container">
-      <div>1</div>
-      <div>2</div>
-      <div>3</div>
-      <div>4</div>
+      <h1>My Portfolio</h1>
+      <p>안녕하세요. 저는 홍길동입니다.</p>
+
+      <ul class="menu">
+        <li><a href="#">소개</a></li>
+        <li><a href="#">프로젝트</a></li>
+        <li><a href="#">연락처</a></li>
+      </ul>
+
+      <div class="project">
+        <div class="card">
+          <p>프로젝트 1</p>
+          <p>HTML/CSS</p>
+        </div>
+        <div class="card">
+          <p>프로젝트 2</p>
+          <p>FlexBox</p>
+        </div>
+        <div class="card">
+          <p>프로젝트 3</p>
+          <p>Grid</p>
+        </div>
+      </div>
+      <footer>Copyright 2026</footer>
     </div>
   </body>
 </html>

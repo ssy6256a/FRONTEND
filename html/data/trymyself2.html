@@ -5,14 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <style>
-      .container {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
+      .box {
+        height: 100px;
+        width: 100px;
+        transition: transform 0.5s ease 1s;
       }
-      .item1 {
-        grid-column: 1/3;
+
+      .box:hover {
+        transform: scale(1.2);
       }
     </style>
   </head>
-  <body></body>
+  <body>
+    <div class="box">박스</div>
+  </body>
 </html>
