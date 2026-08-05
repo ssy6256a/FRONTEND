@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="test">
+      <p>반갑습니다.</p>
+    </div>
+    <!-- <img src="../css/data/left-arrow.png" alt=""> -->
+    <script>
+      const p = "<p>안녕하세요</p>";
+      //   document.getElementById("test")
+      //   document.querySelector("#test").insertAdjacentHTML("afterbegin", p);
+      //   document.querySelector("#test").insertAdjacentHTML("afterend", p);
+      //   document.querySelector("#test").insertAdjacentHTML("beforebegin", p);
+      document.querySelector("#test").insertAdjacentHTML("beforeend", p);
+
+      const img = '<img src="../css/data/left-arrow.png" alt="화살표">';
+      document.body.insertAdjacentHTML("beforeend", img);
+    </script>
+  </body>
+</html>
+
+<!-- 
+기준.insertAdjacentHTML(position, 삽입할 태그)
+afterbegin : 시작되고 난 다음에 넣으셈 - 자식요소 ; 기준태그의 첫번째 자식으로
+afterend : 다음 형제 요소 - 형제요소 ; 기준태그 다음의 형제요소
+beforebegin : 시작 앞 쪽 이전 형제 요소 ; 기준태그의 이전 형제요소
+beforeend : 닫기 전 자식 요소로 ; 기준태그의 마지막 자식으로
+-->

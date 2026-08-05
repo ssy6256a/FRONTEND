@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #box {
+        width: 500px;
+        height: 300px;
+        background-color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box"></div>
+    <div>
+      <input type="radio" name="color" id="blue" value="blue" />파랑
+      <input type="radio" name="color" id="red" value="red" />빨강
+    </div>
+    <script>
+      // 둘중 하나 선택시 value 가져와서 #box 배경색 변경
+      const box = document.querySelector("#box");
+
+      //   이벤트 대상 : radio
+      const blue = document.querySelector("#blue");
+      function click() {
+        box.style.backgroundColor = "blue";
+      }
+      blue.addEventListener("click", click);
+
+      const red = document.querySelector("#red");
+
+      red.addEventListener("click", () => {
+        box.style.backgroundColor = "red";
+      });
+      // 클릭이 되면 / 라디오 찾고, box도 찾고 /
+    </script>
+  </body>
+</html>
