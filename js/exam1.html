@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div * {
+        padding: 10px;
+        margin: 10px;
+      }
+      [read-only] {
+        background-color: lightgray;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>숫자 맞추기</h2>
+    <p>
+      컴퓨터가 생성한 숫자를 맞추는 게임입니다.<br />
+      숫자는 1 ~ 100 사이에 있습니다.
+    </p>
+    <div>
+      <label for="num1">숫자</label>
+      <input type="text" name="num1" id="num1" size="5" />
+      <button type="button">확인</button>
+    </div>
+    <div>
+      <label for="count">추측 횟수</label>
+      <input type="text" name="count" id="count" size="5" readonly />
+    </div>
+    <div>
+      <label for="hint">힌트</label>
+      <input type="text" name="hint" id="hint" readonly />
+    </div>
+    <script>
+      // 1~ 100 임의의 수 생성(컴퓨터가 생성한 수)
+      // Math.random()
+
+      // 확인 누를 때 마다 추측횟수 증가 후 보여주기
+      // 힌트 : 추측값이 작다. 크다 / 정답!
+      // 정답 == 확인버튼 비활성화
+
+      const num1 = document.getElementById("num1");
+      const count = document.getElementById("count");
+      const hint = document.getElementById("hint");
+      const button = document.querySelector("button");
+      const random = Math.floor(Math.random() * 100) + 1;
+      //   console.log(com);
+      const user = Number(num1.value);
+      button.addEventListener("click", () => {
+        // 카운트에 1 추가
+        let attempt = 0;
+        attempt++;
+        count.value = attempt;
+        if (user > com) {
+          hint.innerText = "DOWN!";
+        } else if (user < com) {
+          hint.innerText = "UP!";
+        } else {
+          hint.innerText = "정답!";
+
+          button.ariaReadOnly;
+        }
+      });
+    </script>
+  </body>
+</html>

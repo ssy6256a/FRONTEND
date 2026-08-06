@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .container-fluid {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      span {
+        cursor: pointer;
+      }
+      .navbar {
+        background-color: lightgray;
+        height: 80px;
+      }
+      .navbar-brand {
+        width: 100px;
+        height: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .badge {
+        padding: 10px;
+        margin-right: 20px;
+        border-radius: 10px;
+        background-color: black;
+        color: white;
+      }
+
+      .bg-dark {
+        background-color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container-fulid">
+        <span class="navbar-brand">JSShop</span>
+        <span class="badge bg-dark" id="btn">Dark 🔄️</span>
+      </div>
+    </nav>
+    <script>
+      // Dark 🔄️ <=> light 🔄️
+      // body background 변경 - 클래스명 이용 (classList => add(), replace(), toggle(), remove() ... )
+      const navbar = document.querySelector(".navbar");
+      const body = document.querySelector("body");
+
+      const badge = document.querySelector(".badge");
+
+      badge.addEventListener("click", () => {
+        document.body.classList.toggle("bg-dark");
+        badge.innerHTML = "Light 🔄️";
+      });
+      // console.log(e.target);
+      // if (body.backgroundColor === "white") {
+      //   body.style.backgroundColor = ".bg-dark";
+      // } else {
+      //   body.style.backgroundColor = ".bg-light";
+      // }
+    </script>
+  </body>
+</html>

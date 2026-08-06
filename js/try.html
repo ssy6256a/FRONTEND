@@ -4,14 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <style>
+      #box {
+        width: 150px;
+        height: 150px;
+        background: skyblue;
+      }
+    </style>
   </head>
   <body>
-    <h1 id="title">Hello</h1>
-    <script>
-      let title = document.getElementById("title");
+    <button id="colorBtn">색 변경</button>
 
-      console.log(title);
-      document.getElementById("title").textContent = "안녕하세요";
+    <div id="box"></div>
+    <script>
+      const colorBtn = document.getElementById("colorBtn");
+      const box = document.getElementById("box");
+
+      colorBtn.addEventListener("click", () => {
+        if (box.style.background === "skyblue") {
+          box.style.background = "orange";
+        } else {
+          box.style.background = "skyblue";
+        }
+      });
     </script>
   </body>
 </html>
