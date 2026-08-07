@@ -1,0 +1,27 @@
+* {
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+.container {
+  width: 80%;
+  margin: 100px;
+}
+table {
+  border-collapse: collapse;
+  margin-top: 30px;
+  display: none;
+}
+th,
+td {
+  border: 1px solid black;
+  padding: 0.4em 0.8em;
+}
+input[type="date"] {
+  appearance: none;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #333;
+  font-family: inherit;
+}

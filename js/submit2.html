@@ -41,6 +41,9 @@
         // 이벤트 (submit 중지)
         e.preventDefault();
         const form = e.target;
+
+        const regExp1 = /^\d{3}-\d{4}-\d{4}$/;
+
         // 이름 입력 여부 확인
         if (form.userid.value === "") {
           alert("아이디를 입력해주세요");
@@ -51,8 +54,9 @@
           alert("비밀번호를 입력해주세요");
           form.password.focus();
           return;
-        } else if (form.tel.value === "") {
-          alert("전화번호를 입력해주세요");
+        } else if (!regExp1.test(form.tel.value)) {
+          // 전화번호가 패턴대로 들어왔는지 / 패턴 : 010(3)-1234(4)-1234(4)
+          alert("전화번호를 확인해주세요");
           form.tel.focus();
           return;
         }
